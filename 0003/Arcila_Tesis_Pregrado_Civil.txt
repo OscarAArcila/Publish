@@ -1,0 +1,9 @@
+@mastersthesis{ArcilaGiraldo2025,
+  author       = {Arcila Giraldo, Oscar Alejandro},
+  title        = {Generaci{\'o}n de acelerogramas sint{\'e}ticos para la Luna basados en la metodolog{\'i}a de Kanai-Tajimi},
+  school       = {Universidad del Valle},
+  year         = {2025},
+  type         = {Tesis de Pregrado},
+  url          = {https://univalle.edu.co}
+}
+

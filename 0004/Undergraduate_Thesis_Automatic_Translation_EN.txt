@@ -1,0 +1,9 @@
+@mastersthesis{ArcilaGiraldo2025EN,
+  author       = {Arcila Giraldo, Oscar Alejandro},
+  title        = {Generation of synthetic accelerograms for the Moon based on the Kanai–Tajimi methodology},
+  school       = {Universidad del Valle},
+  year         = {2025},
+  type         = {Undergraduate Thesis},
+  url          = {https://univalle.edu.co}
+}
+
